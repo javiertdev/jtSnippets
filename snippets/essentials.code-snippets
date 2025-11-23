@@ -1,0 +1,339 @@
+{
+	"jt-essentials-data-stringify": {
+		"prefix": ["jt-essentials-data-stringify", "jt-ess-data-stringify"],
+		"body": [
+			"jt.essentials.data.stringify(${1:data}, \"${2:key}\")"
+		],
+		"description": "Convierte un dato a un string homogeneizado para facilitar su almacenamiento y transporte."
+	},
+	"jt-essentials-data-parse": {
+		"prefix": ["jt-essentials-data-parse", "jt-ess-data-parse"],
+		"body": [
+			"jt.essentials.data.parse(\"${1:data}\", \"${2:key}\")"
+		],
+		"description": "Convierte un dato _stringifiado_ a su tipo original."
+	},
+	"jt-essentials-data-encrypt": {
+		"prefix": ["jt-essentials-data-encrypt", "jt-ess-data-encrypt"],
+		"body": [
+			"jt.essentials.data.encrypt(\"${1:content}\", \"${2:key}\")"
+		],
+		"description": "Encripta un contenido usando AES."
+	},
+	"jt-essentials-data-decrypt": {
+		"prefix": ["jt-essentials-data-decrypt", "jt-ess-data-decrypt"],
+		"body": [
+			"jt.essentials.data.decrypt(\"${1:content}\", \"${2:key}\")"
+		],
+		"description": "Desencripta un contenido encriptado usando AES."
+	},
+	"jt-essentials-data-usid": {
+		"prefix": ["jt-essentials-data-usid", "jt-ess-data-usid"],
+		"body": [
+			"jt.essentials.data.usid(\"${1:name}\")"
+		],
+		"description": "Genera un identificador único estático basado en el nombre proporcionado. Siempre devuelve el mismo identificador para el mismo nombre."
+	},
+	"jt-essentials-text-capitalize": {
+		"prefix": ["jt-essentials-text-capitalize", "jt-ess-text-capitalize"],
+		"body": [
+			"jt.essentials.text.capitalize(\"${1:text}\", ${2:false})"
+		],
+		"description": "Capitaliza la primera letra de cada palabra en un texto."
+	},
+	"jt-essentials-text-camelCase": {
+		"prefix": ["jt-essentials-text-camelCase", "jt-ess-text-camelCase"],
+		"body": [
+			"jt.essentials.text.camelCase(\"${1:text}\")"
+		],
+		"description": "Convierte un texto a formato CamelCase y elimina carácteres especiales."
+	},
+	"jt-essentials-text-kebabCase": {
+		"prefix": ["jt-essentials-text-kebabCase", "jt-ess-text-kebabCase"],
+		"body": [
+			"jt.essentials.text.kebabCase(\"${1:text}\")"
+		],
+		"description": "Convierte un texto a formato KebabCase y elimina los carácteres especiales."
+	},
+	"jt-essentials-text-snakeCase": {
+		"prefix": ["jt-essentials-text-snakeCase", "jt-ess-text-snakeCase"],
+		"body": [
+			"jt.essentials.text.snakeCase(\"${1:text}\")"
+		],
+		"description": "Convierte un texto a formato SnakeCase y elimina carácteres especiales."
+	},
+	"jt-essentials-text-reverse": {
+		"prefix": ["jt-essentials-text-reverse", "jt-ess-text-reverse"],
+		"body": [
+			"jt.essentials.text.reverse(\"${1:text}\")"
+		],
+		"description": "Invierte el orden de los caracteres en un texto."
+	},
+	"jt-essentials-text-normalize": {
+		"prefix": ["jt-essentials-text-normalize", "jt-ess-text-normalize"],
+		"body": [
+			"jt.essentials.text.normalize(\"${1:text}\")"
+		],
+		"description": "Normaliza un texto eliminando acentos y caracteres especiales."
+	},
+	"jt-essentials-date-format": {
+		"prefix": ["jt-essentials-date-format", "jt-ess-date-format"],
+		"body": [
+			"jt.essentials.date.format(${1:new Date()}, \"${2:dd/mm/yyyy H:i:s}\")"
+		],
+		"description": "Formatea una fecha a un formato específico."
+	},
+	"jt-essentials-date-parseTimezone": {
+		"prefix": ["jt-essentials-date-parseTimezone", "jt-ess-date-parseTimezone"],
+		"body": [
+			"jt.essentials.date.parseTimezone(${1:new Date()}, \"${2:America/Santiago}\")"
+		],
+		"description": "Convierte una fecha a la zona horaria especificada."
+	},
+	"jt-essentials-date-daysBetween": {
+		"prefix": ["jt-essentials-date-daysBetween", "jt-ess-date-daysBetween"],
+		"body": [
+			"jt.essentials.date.daysBetween(${1:new Date()}, ${2:new Date()})"
+		],
+		"description": "Calcula la cantidad de días entre dos fechas."
+	},
+	"jt-essentials-date-time-add": {
+		"prefix": ["jt-essentials-date-time-add", "jt-ess-date-time-add"],
+		"body": [
+			"jt.essentials.date.time.add(${1:new Date()}, {",
+			"\thours: ${2:1},",
+			"\tminutes: ${3:0},",
+			"\tseconds: ${4:0}",
+			"})"
+		],
+		"description": "Suma tiempo a una fecha."
+	},
+	"jt-essentials-date-time-sub": {
+		"prefix": ["jt-essentials-date-time-sub", "jt-ess-date-time-sub"],
+		"body": [
+			"jt.essentials.date.time.sub(${1:new Date()}, {",
+			"\thours: ${2:1},",
+			"\tminutes: ${3:0},",
+			"\tseconds: ${4:0}",
+			"})"
+		],
+		"description": "Resta tiempo a una fecha."
+	},
+	"jt-essentials-date-days-add": {
+		"prefix": ["jt-essentials-date-days-add", "jt-ess-date-days-add"],
+		"body": [
+			"jt.essentials.date.days.add(${1:new Date()}, ${2:1})"
+		],
+		"description": "Suma días a una fecha."
+	},
+	"jt-essentials-date-days-sub": {
+		"prefix": ["jt-essentials-date-days-sub", "jt-ess-date-days-sub"],
+		"body": [
+			"jt.essentials.date.days.sub(${1:new Date()}, ${2:1})"
+		],
+		"description": "Resta días a una fecha."
+	},
+	"jt-essentials-date-months-add": {
+		"prefix": ["jt-essentials-date-months-add", "jt-ess-date-months-add"],
+		"body": [
+			"jt.essentials.date.months.add(${1:new Date()}, ${2:1})"
+		],
+		"description": "Suma meses a una fecha."
+	},
+	"jt-essentials-date-months-sub": {
+		"prefix": ["jt-essentials-date-months-sub", "jt-ess-date-months-sub"],
+		"body": [
+			"jt.essentials.date.months.sub(${1:new Date()}, ${2:1})"
+		],
+		"description": "Resta meses a una fecha."
+	},
+	"jt-essentials-date-years-add": {
+		"prefix": ["jt-essentials-date-years-add", "jt-ess-date-years-add"],
+		"body": [
+			"jt.essentials.date.years.add(${1:new Date()}, ${2:1})"
+		],
+		"description": "Suma años a una fecha."
+	},
+	"jt-essentials-date-years-sub": {
+		"prefix": ["jt-essentials-date-years-sub", "jt-ess-date-years-sub"],
+		"body": [
+			"jt.essentials.date.years.sub(${1:new Date()}, ${2:1})"
+		],
+		"description": "Resta años a una fecha."
+	},
+	"jt-essentials-date-getAge": {
+		"prefix": ["jt-essentials-date-getAge", "jt-ess-date-getAge"],
+		"body": [
+			"jt.essentials.date.getAge(\"${1:1990-01-01}\")"
+		],
+		"description": "Obtiene la edad a partir de una fecha de nacimiento."
+	},
+	"jt-essentials-date-getDayOfWeek": {
+		"prefix": ["jt-essentials-date-getDayOfWeek", "jt-ess-date-getDayOfWeek"],
+		"body": [
+			"jt.essentials.date.getDayOfWeek(${1:new Date()}, \"${2:es-ES}\")"
+		],
+		"description": "Obtiene el nombre del día de la semana en el idioma especificado."
+	},
+	"jt-essentials-date-getMonth": {
+		"prefix": ["jt-essentials-date-getMonth", "jt-ess-date-getMonth"],
+		"body": [
+			"jt.essentials.date.getMonth(${1:new Date()}, \"${2:es-ES}\")"
+		],
+		"description": "Obtiene el nombre del mes en el idioma especificado."
+	},
+	"jt-essentials-util-mask": {
+		"prefix": ["jt-essentials-util-mask", "jt-ess-util-mask"],
+		"body": [
+			"jt.essentials.util.mask(\"${1:text}\", \"${2:mask}\", ${3:false})"
+		],
+		"description": "Enmascara un texto con un patrón especifico."
+	},
+	"jt-essentials-util-blob": {
+		"prefix": ["jt-essentials-util-blob", "jt-ess-util-blob"],
+		"body": [
+			"jt.essentials.util.blob(\"${1:content}\", \"${2:text/plain}\")"
+		],
+		"description": "Crea un objeto URL a partir de un contenido de texto."
+	},
+	"jt-essentials-util-download": {
+		"prefix": ["jt-essentials-util-download", "jt-ess-util-download"],
+		"body": [
+			"jt.essentials.util.download(\"${1:filename}\", \"${2:url}\")"
+		],
+		"description": "Descarga un archivo desde una URL."
+	},
+	"jt-essentials-util-isMobile": {
+		"prefix": ["jt-essentials-util-isMobile", "jt-ess-util-isMobile"],
+		"body": [
+			"jt.essentials.util.isMobile()"
+		],
+		"description": "Verifica si el dispositivo es móvil."
+	},
+	"jt-essentials-util-theme-get": {
+		"prefix": ["jt-essentials-util-theme-get", "jt-ess-util-theme-get"],
+		"body": [
+			"jt.essentials.util.theme.get()"
+		],
+		"description": "Obtiene el theme configurado en el HTML <html theme=\"{value}\">."
+	},
+	"jt-essentials-util-theme-set": {
+		"prefix": ["jt-essentials-util-theme-set", "jt-ess-util-theme-set"],
+		"body": [
+			"jt.essentials.util.theme.set(\"${1:theme}\")"
+		],
+		"description": "Establece el theme en el HTML <html theme=\"{value}\">."
+	},
+	"jt-essentials-util-theme-browser": {
+		"prefix": ["jt-essentials-util-theme-browser", "jt-ess-util-theme-browser"],
+		"body": [
+			"jt.essentials.util.theme.browser()"
+		],
+		"description": "Obtiene el theme configurado en el navegador."
+	},
+	"jt-essentials-util-lang-get": {
+		"prefix": ["jt-essentials-util-lang-get", "jt-ess-util-lang-get"],
+		"body": [
+			"jt.essentials.util.lang.get()"
+		],
+		"description": "Obtiene el idioma configurado en el HTML <html lang=\"{value}\">."
+	},
+	"jt-essentials-util-lang-set": {
+		"prefix": ["jt-essentials-util-lang-set", "jt-ess-util-lang-set"],
+		"body": [
+			"jt.essentials.util.lang.set(\"${1:lang}\")"
+		],
+		"description": "Establece el idioma en el HTML <html lang=\"{value}\">."
+	},
+	"jt-essentials-util-lang-browser": {
+		"prefix": ["jt-essentials-util-lang-browser", "jt-ess-util-lang-browser"],
+		"body": [
+			"jt.essentials.util.lang.browser()"
+		],
+		"description": "Obtiene el idioma configurado en el navegador."
+	},
+	"jt-essentials-gen-password": {
+		"prefix": ["jt-essentials-gen-password", "jt-ess-gen-password"],
+		"body": [
+			"jt.essentials.gen.password(${1:8}, {",
+			"\tvowels: ${2:true},",
+			"\tconsonants: ${3:true},",
+			"\tnumbers: ${4:true},",
+			"\tmayus: ${5:false},",
+			"\tspecial: ${6:false},",
+			"\thex: ${7:false}",
+			"})"
+		],
+		"description": "Genera una cadena aleatoria de caracteres."
+	},
+	"jt-essentials-gen-loremIpsum": {
+		"prefix": ["jt-essentials-gen-loremIpsum", "jt-ess-gen-loremIpsum"],
+		"body": [
+			"jt.essentials.gen.loremIpsum(${1:100})"
+		],
+		"description": "Genera un texto Lorem Ipsum aleatorio."
+	},
+	"jt-essentials-gen-ip-v4": {
+		"prefix": ["jt-essentials-gen-ip-v4", "jt-ess-gen-ip-v4"],
+		"body": [
+			"jt.essentials.gen.ip.v4()"
+		],
+		"description": "Genera una dirección IPv4 aleatoria."
+	},
+	"jt-essentials-gen-ip-v6": {
+		"prefix": ["jt-essentials-gen-ip-v6", "jt-ess-gen-ip-v6"],
+		"body": [
+			"jt.essentials.gen.ip.v6()"
+		],
+		"description": "Genera una dirección IPv6 aleatoria."
+	},
+	"jt-essentials-log-setup": {
+		"prefix": ["jt-essentials-log-setup", "jt-ess-log-setup"],
+		"body": [
+			"jt.essentials.log.setup({",
+			"\tproject: {",
+			"\t\tname: \"${1:MyProject}\"",
+			"\t},",
+			"\tquantity: ${2:100}",
+			"})"
+		],
+		"description": "Establece la configuración inicial para este proyecto."
+	},
+	"jt-essentials-log-get": {
+		"prefix": ["jt-essentials-log-get", "jt-ess-log-get"],
+		"body": [
+			"jt.essentials.log.get()"
+		],
+		"description": "Obtiene los registros almacenados en la sesión."
+	},
+	"jt-essentials-log-push": {
+		"prefix": ["jt-essentials-log-push", "jt-ess-log-push"],
+		"body": [
+			"jt.essentials.log.push({",
+			"\t${1:logEntry}",
+			"})"
+		],
+		"description": "Agrega un nuevo registro a los registros almacenados en la sesión."
+	},
+	"jt-essentials-log-clear": {
+		"prefix": ["jt-essentials-log-clear", "jt-ess-log-clear"],
+		"body": [
+			"jt.essentials.log.clear()"
+		],
+		"description": "Limpia los logs, sin eliminar la configuración del setup."
+	},
+	"jt-essentials-log-remove": {
+		"prefix": ["jt-essentials-log-remove", "jt-ess-log-remove"],
+		"body": [
+			"jt.essentials.log.remove()"
+		],
+		"description": "Elimina por completo los logs."
+	},
+	"jt-essentials-log-export": {
+		"prefix": ["jt-essentials-log-export", "jt-ess-log-export"],
+		"body": [
+			"jt.essentials.log.export()"
+		],
+		"description": "Exporta los registros almacenados en la sesión a un archivo JSON."
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"jt-yxtus-parse": {
+		"prefix": ["jt-yxtus-parse", "jt-yxt-parse"],
+		"body": [
+			"let yxtus = jt.yxtus.parse(\"${1:text}\");"
+		],
+		"description": "Parse text to HTML using jtYxtus."
+	},
+	"jt-yxtus-document": {
+		"prefix": ["jt-yxtus-document", "jt-yxt-document"],
+		"body": [
+			"let yxtus = jt.yxtus.document(\"${1:text}\");"
+		],
+		"description": "Generate document with output to HTML and anchors using jtYxtus."
+	}
+}

@@ -1,0 +1,43 @@
+{
+  "jt-cnsl": {
+    "prefix": "jt-cl",
+    "body": [
+      "console.log(${1:message});"
+    ],
+    "description": "Console log statement"
+  },
+  "jt-fn": {
+    "prefix": "jt-fn",
+    "body": [
+      "function ${1:functionName}(${2:params}: ${3:type}): ${4:void} {",
+      "\t${5:// body}",
+      "}"
+    ],
+    "description": "Typed function declaration"
+  },
+  "jt-fa": {
+    "prefix": "jt-fa",
+    "body": [
+      "const ${1:functionName} = (${2:params}: ${3:type}): ${4:void} => {",
+      "\t${5:// body}",
+      "};"
+    ],
+    "description": "Typed arrow function"
+  },
+  "jt-interface": {
+    "prefix": "jt-interface",
+    "body": [
+      "interface i${1:InterfaceName} {",
+      "\t${2:property}: ${3:type};",
+      "}"
+    ],
+    "description": "Interface declaration"
+  },
+  "jt-type": {
+    "prefix": "jt-type",
+    "body": [
+      "type t${1:TypeName} = ${2:type};"
+    ],
+    "description": "Type alias"
+  }
+}

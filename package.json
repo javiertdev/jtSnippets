@@ -1,0 +1,59 @@
+{
+  "name": "jt-snippets",
+  "displayName": "jtSnippets",
+  "description": "Snippets de las librerías NPM de jtEssentials, jtCedula, jtTransform y jtYxtus",
+  "version": "1.0.0",
+  "icon": "resources/logo.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/javiertdev/jtSnippets.git"
+  },
+  "publisher": "javiertdev",
+  "author": {
+    "name": "javiert.dev",
+    "email": "vscode@javiert.dev",
+    "url": "https://javiert.dev"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "galleryBanner": {
+    "color": "#004202",
+    "theme": "dark"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./snippets/basic.code-snippets"
+      },
+      {
+        "language": "javascript",
+        "path": "./snippets/core.code-snippets"
+      },
+      {
+        "language": "javascript",
+        "path": "./snippets/essentials.code-snippets"
+      },
+      {
+        "language": "javascript",
+        "path": "./snippets/cedula.code-snippets"
+      },
+      {
+        "language": "javascript",
+        "path": "./snippets/transform.code-snippets"
+      },
+      {
+        "language": "javascript",
+        "path": "./snippets/yxtus.code-snippets"
+      }
+    ]
+  },
+  "scripts": {
+    "pkg": "npx vsce package"
+  }
+}

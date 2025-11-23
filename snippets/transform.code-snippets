@@ -1,0 +1,128 @@
+{
+	"jt-transform-numberToLetter": {
+		"prefix": ["jt-transform-numberToLetter", "jt-trans-numberToLetter"],
+		"body": [
+			"jt.transform.numberToLetter(${1:number})"
+		],
+		"description": "Transforma números a su representación en letras en español."
+	},
+	"jt-transform-letterToNumber": {
+		"prefix": ["jt-transform-letterToNumber", "jt-trans-letterToNumber"],
+		"body": [
+			"jt.transform.letterToNumber(\"${1:text}\")"
+		],
+		"description": "Transforma una cadena de texto que representa un número en letras a su valor numérico."
+	},
+	"jt-transform-size-format": {
+		"prefix": ["jt-transform-size-format", "jt-trans-size-format"],
+		"body": [
+			"jt.transform.size.format(${1:bytes}, ${2:2})"
+		],
+		"description": "Transforma bytes a un formato legible."
+	},
+	"jt-transform-size-unformat": {
+		"prefix": ["jt-transform-size-unformat", "jt-trans-size-unformat"],
+		"body": [
+			"jt.transform.size.unformat(\"${1:size}\")"
+		],
+		"description": "Transforma un tamaño legible a bytes."
+	},
+	"jt-transform-nato-format": {
+		"prefix": ["jt-transform-nato-format", "jt-trans-nato-format"],
+		"body": [
+			"jt.transform.nato.format(\"${1:text}\")"
+		],
+		"description": "Formatea un texto a código NATO."
+	},
+	"jt-transform-nato-unformat": {
+		"prefix": ["jt-transform-nato-unformat", "jt-trans-nato-unformat"],
+		"body": [
+			"jt.transform.nato.unformat(\"${1:text}\")"
+		],
+		"description": "Desformatea un texto en código NATO a su representación original."
+	},
+	"jt-transform-morse-format": {
+		"prefix": ["jt-transform-morse-format", "jt-trans-morse-format"],
+		"body": [
+			"jt.transform.morse.format(\"${1:text}\")"
+		],
+		"description": "Formatea un texto a código Morse."
+	},
+	"jt-transform-morse-unformat": {
+		"prefix": ["jt-transform-morse-unformat", "jt-trans-morse-unformat"],
+		"body": [
+			"jt.transform.morse.unformat(\"${1:text}\")"
+		],
+		"description": "Desformatea un texto en código Morse a su representación original."
+	},
+	"jt-transform-braille-format": {
+		"prefix": ["jt-transform-braille-format", "jt-trans-braille-format"],
+		"body": [
+			"jt.transform.braille.format(\"${1:text}\")"
+		],
+		"description": "Formatea un texto a Braille."
+	},
+	"jt-transform-braille-unformat": {
+		"prefix": ["jt-transform-braille-unformat", "jt-trans-braille-unformat"],
+		"body": [
+			"jt.transform.braille.unformat(\"${1:text}\")"
+		],
+		"description": "Desformatea un texto en Braille a su representación original."
+	},
+	"jt-transform-date-weekDay": {
+		"prefix": ["jt-transform-date-weekDay", "jt-trans-date-weekDay"],
+		"body": [
+			"jt.transform.date.weekDay(${1:new Date()}, \"${2:es-ES}\")"
+		],
+		"description": "Obtiene el nombre del día de la semana en el idioma especificado."
+	},
+	"jt-transform-date-month": {
+		"prefix": ["jt-transform-date-month", "jt-trans-date-month"],
+		"body": [
+			"jt.transform.date.month(${1:new Date()}, \"${2:es-ES}\")"
+		],
+		"description": "Obtiene el nombre del mes en el idioma especificado."
+	},
+	"jt-transform-color-toRGB": {
+		"prefix": ["jt-transform-color-toRGB", "jt-trans-color-toRGB"],
+		"body": [
+			"jt.transform.color.toRGB(\"${1:color}\")"
+		],
+		"description": "Convierte un color en formato string a un objeto RGB."
+	},
+	"jt-transform-color-toRGBA": {
+		"prefix": ["jt-transform-color-toRGBA", "jt-trans-color-toRGBA"],
+		"body": [
+			"jt.transform.color.toRGBA(\"${1:color}\")"
+		],
+		"description": "Convierte un color en formato string a un objeto RGBA."
+	},
+	"jt-transform-color-toHex": {
+		"prefix": ["jt-transform-color-toHex", "jt-trans-color-toHex"],
+		"body": [
+			"jt.transform.color.toHex(\"${1:color}\")"
+		],
+		"description": "Convierte un color en formato string a un string en formato hexadecimal."
+	},
+	"jt-transform-color-toCMYK": {
+		"prefix": ["jt-transform-color-toCMYK", "jt-trans-color-toCMYK"],
+		"body": [
+			"jt.transform.color.toCMYK(\"${1:color}\")"
+		],
+		"description": "Convierte un color en formato string a un string en formato CMYK."
+	},
+	"jt-transform-color-toCMYB": {
+		"prefix": ["jt-transform-color-toCMYB", "jt-trans-color-toCMYB"],
+		"body": [
+			"jt.transform.color.toCMYB(\"${1:color}\")"
+		],
+		"description": "Es lo mismo que toCMYK, pero con un nombre diferente."
+	},
+	"jt-transform-color-toAll": {
+		"prefix": ["jt-transform-color-toAll", "jt-trans-color-toAll"],
+		"body": [
+			"jt.transform.color.toAll(\"${1:color}\")"
+		],
+		"description": "Convierte un color en formato string a un objeto con todas sus representaciones."
+	}
+}

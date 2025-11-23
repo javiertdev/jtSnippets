@@ -1,0 +1,78 @@
+{
+	"jt-cedula-run-validate": {
+		"prefix": ["jt-cedula-run-validate", "jt-ced-run-validate"],
+		"body": [
+			"jt.cedula.run.validate(\"${1:run}\")"
+		],
+		"description": "Valida el RUN/RUT."
+	},
+	"jt-cedula-run-dv": {
+		"prefix": ["jt-cedula-run-dv", "jt-ced-run-dv"],
+		"body": [
+			"jt.cedula.run.dv(\"${1:runBody}\")"
+		],
+		"description": "Calcula el dígito verificador del RUN/RUT."
+	},
+	"jt-cedula-run-format": {
+		"prefix": ["jt-cedula-run-format", "jt-ced-run-format"],
+		"body": [
+			"jt.cedula.run.format(\"${1:run}\", ${2:false})"
+		],
+		"description": "Formatea el RUN/RUT."
+	},
+	"jt-cedula-run-unformat": {
+		"prefix": ["jt-cedula-run-unformat", "jt-ced-run-unformat"],
+		"body": [
+			"jt.cedula.run.unformat(\"${1:run}\", ${2:false})"
+		],
+		"description": "Desformatea el RUN/RUT."
+	},
+	"jt-cedula-run-generate": {
+		"prefix": ["jt-cedula-run-generate", "jt-ced-run-generate"],
+		"body": [
+			"jt.cedula.run.generate(${1:1}, {",
+			"\tmin: ${2:1},",
+			"\tmax: ${3:27}",
+			"})"
+		],
+		"description": "Genera un RUN/RUT aleatorio."
+	},
+	"jt-cedula-run-getAge": {
+		"prefix": ["jt-cedula-run-getAge", "jt-ced-run-getAge"],
+		"body": [
+			"jt.cedula.run.getAge(\"${1:run}\")"
+		],
+		"description": "Calcula la edad a partir del RUN/RUT."
+	},
+	"jt-cedula-documentNumber-unformat": {
+		"prefix": ["jt-cedula-documentNumber-unformat", "jt-ced-documentNumber-unformat"],
+		"body": [
+			"jt.cedula.documentNumber.unformat(\"${1:serial}\")"
+		],
+		"description": "Desformatea el número de documento."
+	},
+	"jt-cedula-documentNumber-format": {
+		"prefix": ["jt-cedula-documentNumber-format", "jt-ced-documentNumber-format"],
+		"body": [
+			"jt.cedula.documentNumber.format(\"${1:serial}\")"
+		],
+		"description": "Formatea el número de documento."
+	},
+	"jt-cedula-documentNumber-validate": {
+		"prefix": ["jt-cedula-documentNumber-validate", "jt-ced-documentNumber-validate"],
+		"body": [
+			"jt.cedula.documentNumber.validate(\"${1:serial}\")"
+		],
+		"description": "Valida el número de documento."
+	},
+	"jt-cedula-documentNumber-generate": {
+		"prefix": ["jt-cedula-documentNumber-generate", "jt-ced-documentNumber-generate"],
+		"body": [
+			"jt.cedula.documentNumber.generate(${1:1}, {",
+			"\tonlyOld: ${2:false},",
+			"\tonlyNew: ${3:false}",
+			"})"
+		],
+		"description": "Genera un número de documento aleatorio."
+	}
+}

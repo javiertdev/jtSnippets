@@ -1,0 +1,44 @@
+{
+	"jt-core-import": {
+		"prefix": "jt-core-import",
+		"body": [
+			"import jtEssentials from '@javiert.dev/essentials';",
+			"import jtCedula from '@javiert.dev/cedula';",
+			"import jtTransform from '@javiert.dev/transform';",
+			"import jtYxtus from '@javiert.dev/yxtus';"
+		],
+		"description": "Importa todas las librerias NPM de javiert.dev usando ES6 modules"
+	},
+    "jt-core-setup": {
+        "prefix": "jt-core-setup",
+        "body": [
+            "const jt = {",
+            "   essentials: jtEssentials,",
+            "   cedula: jtCedula,",
+            "   transform: jtTransform,",
+            "   yxtus: new jtYxtus()",
+            "}"
+        ],
+		"description": "Declara la constante jt para utilizar todo el paquete JT"
+    },
+    "jt-core-file": {
+        "prefix": "jt-core-setup",
+        "body": [
+			"import jtEssentials from '@javiert.dev/essentials';",
+			"import jtCedula from '@javiert.dev/cedula';",
+			"import jtTransform from '@javiert.dev/transform';",
+			"import jtYxtus from '@javiert.dev/yxtus';",
+            "",
+            "const jt = {",
+            "   essentials: jtEssentials,",
+            "   cedula: jtCedula,",
+            "   transform: jtTransform,",
+            "   yxtus: new jtYxtus()",
+            "}",
+            "",
+            "export default jt;"
+        ],
+		"description": "Genera el archivo JT",
+        "isFileTemplate": true
+    }
+}
