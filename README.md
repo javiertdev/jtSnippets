@@ -31,7 +31,7 @@ Basic programming snippets for JavaScript/TypeScript:
 
 #### jtEssentials
 
-[![jtSnippets - jtEssentials](https://s6.imgcdn.dev/YKWtzh.png](https://www.npmjs.com/package/@javiert.dev/essentials)
+[![jtSnippets - jtEssentials](https://s6.imgcdn.dev/YKWtzh.png)](https://www.npmjs.com/package/@javiert.dev/essentials)
 
 Complete snippets for [@javiert.dev/essentials](https://www.npmjs.com/package/@javiert.dev/essentials) with all utilities organized by module:
 
