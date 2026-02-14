@@ -2,7 +2,7 @@
   "name": "jt-snippets",
   "displayName": "jtSnippets",
   "description": "Snippets de las librerías NPM de jtEssentials, jtCedula, jtTransform y jtYxtus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icon": "resources/logo.png",
   "repository": {
     "type": "git",
@@ -49,6 +49,30 @@
       },
       {
         "language": "javascript",
+        "path": "./snippets/yxtus.code-snippets"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/basic.code-snippets"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/core.code-snippets"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/essentials.code-snippets"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/cedula.code-snippets"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/transform.code-snippets"
+      },
+      {
+        "language": "typescript",
         "path": "./snippets/yxtus.code-snippets"
       }
     ]
